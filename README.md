@@ -10,7 +10,7 @@
 
 [![Watch Live](https://img.shields.io/badge/Watch_Live-twitch.tv%2Fkorivash-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://twitch.tv/korivash)
 [![Listen in Browser](https://img.shields.io/badge/Listen_Live-music.korivash.com-FF2BB8?style=for-the-badge&logo=headphones&logoColor=white)](https://music.korivash.com)
-[![Join Discord](https://img.shields.io/badge/Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/VhAj8K4C6F)
+[![Join Discord](https://img.shields.io/badge/Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Ky9C72tsU9)
 
 </div>
 
@@ -36,7 +36,7 @@ Korivash Radio is a live 24/7 dark phonk and night drive radio stream on Twitch.
 | Listen in browser | [music.korivash.com](https://music.korivash.com) |
 | Full command list | [COMMANDS.md](./COMMANDS.md) |
 | Viewer guide (non-tech) | [VIEWER-GUIDE.md](./VIEWER-GUIDE.md) |
-| Discord | [discord.gg/VhAj8K4C6F](https://discord.gg/VhAj8K4C6F) |
+| Discord | [discord.gg/Ky9C72tsU9](https://discord.gg/Ky9C72tsU9) |
 
 ---
 
@@ -190,6 +190,6 @@ A background Node.js monitor runs checks every 60 seconds: it validates the bot'
 
 *Sleep · Study · Drive · Relax*
 
-**[twitch.tv/korivash](https://twitch.tv/korivash) · [music.korivash.com](https://music.korivash.com) · [discord.gg/VhAj8K4C6F](https://discord.gg/VhAj8K4C6F)**
+**[twitch.tv/korivash](https://twitch.tv/korivash) · [music.korivash.com](https://music.korivash.com) · [discord.gg/Ky9C72tsU9](https://discord.gg/Ky9C72tsU9)**
 
 </div>
